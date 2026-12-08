@@ -1,7 +1,7 @@
 # tplink-vlan-as-code
 
 Declarative 802.1Q VLAN and PVID management for TP-Link **Easy Smart** switches
-(TL-SG105E, TL-SG108E, TL-SG108PE, TL-SG116E and relatives).
+(TL-SG105E, TL-SG108E, TL-SG108PE, TL-SG116E and relatives). Tested with a few.
 
 These switches have no API, no SSH and no serial console, only a web UI. This
 tool lets you describe the whole L2 network in one TOML file and then:
